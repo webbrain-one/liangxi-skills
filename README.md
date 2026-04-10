@@ -1,6 +1,6 @@
 <div align="center">
 
-# liangxi-skills
+# 凉兮-skills
 
 > 把公开可见的推文、交易复盘和表达习惯，整理成一个能直接调用的交易型 Skill。
 
